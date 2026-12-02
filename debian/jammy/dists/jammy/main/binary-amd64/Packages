@@ -1,14 +1,14 @@
 Package: lomo-backend
-Version: 2026-11-24.01-10-52.0.c68fe80
+Version: 2026-12-02.09-36-09.0.aca8685
 Maintainer: Lomoware
 Architecture: amd64
 Priority: 1
 Section: main
-Filename: pool/main/l/lomo-backend/lomo-backend_2026-11-24.01-10-52.0.c68fe80_amd64.deb
-Size: 11770920
-SHA256: d43a31f50d34f99f3f87b67659b60eb56c1174d699a312eb33b02a3eb91179e0
-SHA1: 56bec5d0f48318cc897be239d47a65c3aa218456
-MD5sum: b2743d525dbb21c1a6e95cd76c20e142
+Filename: pool/main/l/lomo-backend/lomo-backend_2026-12-02.09-36-09.0.aca8685_amd64.deb
+Size: 11778432
+SHA256: 5834ab6d562053c1eea87f9222c2e4292458311a6fd215f927b495753a9592f9
+SHA1: 066d6710af5e08efa29e696e1d871c393cd78387
+MD5sum: 6863acaa03ba304a05e1ca365f3fd6ed
 Description: lomo backend
 Depends: sqlite3, zip, libimage-exiftool-perl, ffmpeg, rsync, lomo-vips, libblkid1, util-linux
 
