@@ -1,14 +1,14 @@
 Package: lomo-backend
-Version: 2026-12-02.09-36-09.0.aca8685
+Version: 2026-12-04.09-29-52.0.ca08bdf
 Maintainer: Lomoware
 Architecture: armhf
 Priority: 1
 Section: main
-Filename: pool/main/l/lomo-backend/lomo-backend_2026-12-02.09-36-09.0.aca8685_armhf.deb
-Size: 10369556
-SHA256: 05ee620fd20e0a67bb546da37f89720786f3e799b5a3005e269530ba0c5c5ebc
-SHA1: ef13b97c7b4a801b807b2fc37d320052da64bad7
-MD5sum: ecd2f1b17fda1bf34be985084befd409
+Filename: pool/main/l/lomo-backend/lomo-backend_2026-12-04.09-29-52.0.ca08bdf_armhf.deb
+Size: 10372132
+SHA256: 1029955a9c86ab9373e630dac21bed65ee7d0457f2c6eba9be100767d6c045ea
+SHA1: dc21055463cc892e2d6714aa11dc8f7706909eb8
+MD5sum: 5ce6f7eb28fc389ab6abc579e5b53771
 Description: lomo backend
 Depends: sqlite3, zip, libimage-exiftool-perl, ffmpeg, rsync, lomo-vips, libblkid1, util-linux, samba, samba-common-bin, smbclient, cifs-utils
 

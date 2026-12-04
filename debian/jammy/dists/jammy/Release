@@ -2,19 +2,19 @@ Origin: Lomorage
 Label: Lomorage
 Suite: stable
 Codename: jammy
-Date: Wed, 02 Dec 2026 17:50:00 UTC
+Date: Fri, 04 Dec 2026 17:41:58 UTC
 Architectures: amd64
 Components: main
 Description: Lomoware packages hosted on lomoware github repository
 MD5Sum:
- b48929fcbd0fc2033e20d5a7d21c1768 1180 main/binary-amd64/Packages
- 40d48556a57af1ea11c3e056378fd80a 625 main/binary-amd64/Packages.gz
+ 50d34126fb77145383de48f3536160b6 1180 main/binary-amd64/Packages
+ 8d96d4d9fd571c7df6464ee602e8cb50 624 main/binary-amd64/Packages.gz
  a7ea2f969c06bb5d40720b349cc3502c 153 main/binary-amd64/Release
 SHA1:
- 56e2ee5e9883b5c0f1cb1bbcfd735c8fcd1c49ac 1180 main/binary-amd64/Packages
- 3863926d521123c6e894d5e0b3442c41c8fc685a 625 main/binary-amd64/Packages.gz
+ 936d067012d8a24907c051d99516b92e81d9c3fd 1180 main/binary-amd64/Packages
+ 7499709a09ce547dbc11061a455dfe8d702c4691 624 main/binary-amd64/Packages.gz
  b5bba940f56b7a5f25b45ff3e097a478a430385e 153 main/binary-amd64/Release
 SHA256:
- fbaa8709aa44b3ff8c3e095408ee24da01042f6a410502ccbcdb9ea61b4384b1 1180 main/binary-amd64/Packages
- f4daf4b2b2a98bc855b3023ac265906f258a0ea299320e1646799c3c069094c2 625 main/binary-amd64/Packages.gz
+ e35dbfdb28284f78bb1f7552234e7f12eff760a4224256911ecb82041c784fb4 1180 main/binary-amd64/Packages
+ 51db5ad4bb29661ffa6c1b051a616be258e303a4b59f8e200ffc1d383e1d413c 624 main/binary-amd64/Packages.gz
  bac785b24d62d4f840e0c3e9a8d11eca4c42e3ba47febd6bbe87cd862e08957d 153 main/binary-amd64/Release

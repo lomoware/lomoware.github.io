@@ -2,19 +2,19 @@ Origin: Lomorage
 Label: Lomorage
 Suite: stable
 Codename: noble
-Date: Wed, 02 Dec 2026 17:50:00 UTC
+Date: Fri, 04 Dec 2026 17:41:59 UTC
 Architectures: amd64
 Components: main
 Description: Lomoware packages hosted on lomoware github repository
 MD5Sum:
- e4993ce7ba13e62bc5f843da02bc60d4 1180 main/binary-amd64/Packages
- a08b89e30b64459a4342361abcfca5c6 626 main/binary-amd64/Packages.gz
+ a46cf05fd381455b506f8dfebaeffa24 1180 main/binary-amd64/Packages
+ 2d8a64a75c0f83a7d48258210353aed6 625 main/binary-amd64/Packages.gz
  a7ea2f969c06bb5d40720b349cc3502c 153 main/binary-amd64/Release
 SHA1:
- 96fa40c98d1b1dce7ef6e72b2547cef836ec1944 1180 main/binary-amd64/Packages
- e06b7ecbb6e993c3dd47c214db955b9ba499595d 626 main/binary-amd64/Packages.gz
+ 21830576c0cabed84b035453431030b936145591 1180 main/binary-amd64/Packages
+ 34727eacb63e89f909f90c522b1b9f3c9e1ffbc8 625 main/binary-amd64/Packages.gz
  b5bba940f56b7a5f25b45ff3e097a478a430385e 153 main/binary-amd64/Release
 SHA256:
- 63b9ddaac19c6917c20f0be0b1c7b549040fe0ee460958b8131122fcd7d41dc1 1180 main/binary-amd64/Packages
- 25a28f6301ede06e220c59efa2cb5859df8e0ef43f5e2fc6bdf46ea75e56f316 626 main/binary-amd64/Packages.gz
+ abb3af6e32d84ff5789942a101c195634c2030d55c5c7909b0366ee70c64ec5e 1180 main/binary-amd64/Packages
+ 986592258cb4997157d54c27d0833d8442b38a39fea848467b221f0e29246115 625 main/binary-amd64/Packages.gz
  bac785b24d62d4f840e0c3e9a8d11eca4c42e3ba47febd6bbe87cd862e08957d 153 main/binary-amd64/Release
