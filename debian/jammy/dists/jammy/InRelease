@@ -5,35 +5,35 @@ Origin: Lomorage
 Label: Lomorage
 Suite: stable
 Codename: jammy
-Date: Fri, 04 Dec 2026 17:41:58 UTC
+Date: Mon, 07 Dec 2026 20:35:35 UTC
 Architectures: amd64
 Components: main
 Description: Lomoware packages hosted on lomoware github repository
 MD5Sum:
- 50d34126fb77145383de48f3536160b6 1180 main/binary-amd64/Packages
- 8d96d4d9fd571c7df6464ee602e8cb50 624 main/binary-amd64/Packages.gz
+ 5556d74bc70e6b817c96807555f9a7b4 1180 main/binary-amd64/Packages
+ 939a25fa653b7349abb5ef24f1debdb1 623 main/binary-amd64/Packages.gz
  a7ea2f969c06bb5d40720b349cc3502c 153 main/binary-amd64/Release
 SHA1:
- 936d067012d8a24907c051d99516b92e81d9c3fd 1180 main/binary-amd64/Packages
- 7499709a09ce547dbc11061a455dfe8d702c4691 624 main/binary-amd64/Packages.gz
+ ee8eb9c713fa6b5c25fd40235ab69156a03b90f9 1180 main/binary-amd64/Packages
+ 7f854f4ca21cbb0e3acc1545e8ea88f6b2296814 623 main/binary-amd64/Packages.gz
  b5bba940f56b7a5f25b45ff3e097a478a430385e 153 main/binary-amd64/Release
 SHA256:
- e35dbfdb28284f78bb1f7552234e7f12eff760a4224256911ecb82041c784fb4 1180 main/binary-amd64/Packages
- 51db5ad4bb29661ffa6c1b051a616be258e303a4b59f8e200ffc1d383e1d413c 624 main/binary-amd64/Packages.gz
+ a3804766ce66b706deec8c2570937c29cf17b0a6c4b5f48d0e03e79954f795d8 1180 main/binary-amd64/Packages
+ 16aed0c0343aea0b93e99e45a1e47e143286483303f0eff0eff97695c4d1d614 623 main/binary-amd64/Packages.gz
  bac785b24d62d4f840e0c3e9a8d11eca4c42e3ba47febd6bbe87cd862e08957d 153 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEE0ZA6IsTOaXshMFQSTDmuTU9blKIFAmsS+2YACgkQTDmuTU9b
-lKIxyg//URZCS8mlvKf8rPvoZ0zjIdV5nKCNCILpFNxTlNht6S27nDX7NvGGHo7y
-DrBQ5VaC/iUSWR5Ojqmd1c8e74aJTadW1w5zFmUH7mEVWd0uDVMzHNwgwh2Nzstf
-PWrHL17L+AmuYM93rnC7VGvnchDcjI+VA3KegC0dzDZ6qqMVWzoYTibhbUZSC/tZ
-SR4c9o8xC2xbTNnOLNGaC1yq205cwyGfYrU8wysznGM4igEN0N6vcUN8vctyfRwq
-KWRbSM+g0luCkyK/qBbNHIz6rrsbb7o4PunGDiLc4Mx8JVyCb+Qw0EY03VNQPDOr
-myJ+ORtgvOJ1gJuphuMfNcqiHRcxG//K+poLoqa5fuDOjItU3UCNVNknasmiye2A
-Yu/sUW5PnJAA6QdPVv2c3nC6oxxi4GAAx1EwdczJYAO6RwVbZDijJaxv3q37X3Rx
-6qP3vy86dBizJAi73REfB+vKPoMr6fVq384MzQYBG32wOuWhbce8EysdCi1tw7yq
-GTfH92r0tKJaYIVmwO1gVaccYYCEPdBePbmpdL9mkXtseVIAa3jLyGMrFgYKi6st
-HTaQ9qjoMjo2AUqlb2bqG4nUYS2M6rQVSyV0Ags+r13vMyN82E96qAhqWSjEj78/
-1zzCgytL5vvN8wqZh1ZVS/mWu60K52OGsQD9UGY9lvw4hiX2+9k=
-=eNWs
+iQIzBAEBCgAdFiEE0ZA6IsTOaXshMFQSTDmuTU9blKIFAmsXGJcACgkQTDmuTU9b
+lKIXKA/9GOoYnoQcb7I8WdrSXXb5WvW9OLeziTrOb63p7ORpT7Ohlqta1HBtUNKk
+3vR6lT+jDo2koLEaMN7iirFKMlaHFtF1BNb5vMdLNjmCyelOLZd3dANKxh3mrAoR
+2cN9SoPUuhDHwHi45nqW8jPIFsUpBUyIPslG7rHnUa1YTlBzHqZnViZm76E4YjCq
+/JlyfsKRPUU+GMPesCMtommGQIPmqX6LCWbHJhEiF8LJpx2+4YmhM0yuhpxSmVvT
+xew+Lujliujt03844lWfOtlXCCEYTGLYDiaXSo2b4vpQIQUxgMneU9iuJoL7Bggp
++Suy8SIsiGE8b3+jRPJ3yGLKaYBaDEGuVed3GUYJ9J9WgIMuv44veKkniL14bLj7
+wNffenYuBTNRa7G1XnrNLb6douxqXR5/lswNlnxCLWPnMI0EGEVWqd29Wpei2Xfy
+pmwNSRVcQDdJGGzGUQ6M8dFMKIn3s0EQVsmRECewa/J15IU3xt4m9gskB55GvtXL
+LWBWVF95qvzJQs2d1xVkJsT8mtAajy+2V++62PpNuKfxAufBNsUtWk4u0Us86JXP
+CgsgEGC/TirUoQfORH2GxkxPnzPK9TzCS098DVOd6q5Dr4tI0wETzY3iXsY2vnD5
+7e36n6ebHnoVcM1Lq9tutXMV+5d10PSZIFnT9DAd8ARwUrUVYBU=
+=DEik
 -----END PGP SIGNATURE-----

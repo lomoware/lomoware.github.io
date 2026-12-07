@@ -25,16 +25,16 @@ Description: Spin down idle hard disks
  hd-idle is 10 minutes.
 
 Package: lomo-backend
-Version: 2026-12-04.09-29-52.0.ca08bdf
+Version: 2026-12-07.12-32-01.0.7bb2713
 Maintainer: Lomoware
 Architecture: arm64
 Priority: 1
 Section: main
-Filename: pool/main/l/lomo-backend/lomo-backend_2026-12-04.09-29-52.0.ca08bdf_arm64.deb
-Size: 10151680
-SHA256: 187d87d96528d41b1613a9cfeec438799cd552b135dbef6fb9e33170a21bc104
-SHA1: c3c82ee3c0caf24e636df6ac9583a9209e24a07b
-MD5sum: caea4aa4951bb85021901636d6478b00
+Filename: pool/main/l/lomo-backend/lomo-backend_2026-12-07.12-32-01.0.7bb2713_arm64.deb
+Size: 10150896
+SHA256: b34d56f8d37f563d87d97b1a984c7c03a33b2fb6acf933ce32e17312600e9d0a
+SHA1: 1c39899e938754670af62ae695deec092808bc61
+MD5sum: c6367fe6da22b8872f6a67fa4d60a8ae
 Description: lomo backend
 Depends: sqlite3, zip, libimage-exiftool-perl, ffmpeg, rsync, lomo-vips, libblkid1, util-linux
 
