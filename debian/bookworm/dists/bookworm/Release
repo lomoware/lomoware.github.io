@@ -2,37 +2,37 @@ Origin: Lomorage
 Label: Lomorage
 Suite: stable
 Codename: bookworm
-Date: Mon, 07 Dec 2026 20:35:31 UTC
+Date: Tue, 22 Dec 2026 23:09:16 UTC
 Architectures: armhf arm64 amd64
 Components: main
 Description: Lomoware packages hosted on lomoware github repository
 MD5Sum:
- fb6b00a70f132f514338091d3b53737e 5398 main/binary-armhf/Packages
- e56b8a2e29ba62350ab2599a36493e88 2152 main/binary-armhf/Packages.gz
+ f01e45ad16caec6dacc0b648de65054d 5398 main/binary-armhf/Packages
+ c1e4382b500e028cb92ce7b7ba62e030 2135 main/binary-armhf/Packages.gz
  932285e7366ee6f2cbc2445c19e5ed8d 153 main/binary-armhf/Release
- f8f401ed3030d3091ddde798d6659021 5349 main/binary-arm64/Packages
- 861416af7ffaa893daac66e1679da16f 2149 main/binary-arm64/Packages.gz
+ 9dd0fb39cbda87fd95250059669db577 5349 main/binary-arm64/Packages
+ 86ea348258837bda9670a915e4582ffc 2133 main/binary-arm64/Packages.gz
  3df080393a9e667532b46f62610bc08a 153 main/binary-arm64/Release
- 90ff0a8b66b465380d35810b235cdf5c 5335 main/binary-amd64/Packages
- 84867315e3704cb82a233851e9372d99 2148 main/binary-amd64/Packages.gz
+ bce6513a9e2527f3d2ce41ef7462f8e9 5335 main/binary-amd64/Packages
+ b541b7f18213def2db552f8e8252d5e1 2133 main/binary-amd64/Packages.gz
  a7ea2f969c06bb5d40720b349cc3502c 153 main/binary-amd64/Release
 SHA1:
- de175e29f86cac0b7ffe6c70adb4119551c4cb32 5398 main/binary-armhf/Packages
- 03094ac5a6068aed27c10b7d9740ecacbaf141e2 2152 main/binary-armhf/Packages.gz
+ 0571b63b82b25aaeb1652c902786b85091a224e7 5398 main/binary-armhf/Packages
+ f98858a7076cfe7ee47c159a1bb360a7364bd448 2135 main/binary-armhf/Packages.gz
  3933a90b1a26f2f5aaa826e860c53dfdd5336d92 153 main/binary-armhf/Release
- bae178d06cc8cc74c8deced4947979a291275c9c 5349 main/binary-arm64/Packages
- 250204337fe98b575e5800da2747624968386503 2149 main/binary-arm64/Packages.gz
+ fb054200a2816eef8c8626ad59779fe6da07b5e7 5349 main/binary-arm64/Packages
+ 434e885533b4400a1f48a7d16a78b398e68fb29a 2133 main/binary-arm64/Packages.gz
  64d7d89cf5bc68572c0da4fb4f6a4ea0024b996d 153 main/binary-arm64/Release
- 1e26418e6e566f3577110f040b392e2f44f7e997 5335 main/binary-amd64/Packages
- b3f87ef83a0299350c946b1578e52bf615f9bd9b 2148 main/binary-amd64/Packages.gz
+ cfb606fb5ed303c09c4e24e70ff0f4f763a1435b 5335 main/binary-amd64/Packages
+ 8051429a0031d36e196c7bfe5c5048f7b394b09b 2133 main/binary-amd64/Packages.gz
  b5bba940f56b7a5f25b45ff3e097a478a430385e 153 main/binary-amd64/Release
 SHA256:
- 7573619a6eef6801a6d9b1db04a25673a329b16c8c27e07497465294fbffadd2 5398 main/binary-armhf/Packages
- 3a90ac0a807bd569c88eb0ccacebd01113b376b5395a1022250e11980453f01d 2152 main/binary-armhf/Packages.gz
+ a971e39ed68415b6fe4884b1024e4b30576110342b9eb8cd98370b80e3b9a6e7 5398 main/binary-armhf/Packages
+ 51cac8be157d2fd6d72ffaf587e2bfd9da5840205278bcfdf2505707f44066a6 2135 main/binary-armhf/Packages.gz
  3092eded57e71f6cfd1557b2d238da0303049c7676c18cfcb1bc9a3660c602b9 153 main/binary-armhf/Release
- 64076d771ca74d1ca96d57a7a4caf20613262e9fc7f8f1e4af098c72210ea5e8 5349 main/binary-arm64/Packages
- caf6e3cfb66535746f6084d9ccaf85cea65c2376032b1b444849439d0ce5fd55 2149 main/binary-arm64/Packages.gz
+ 65d428ae851aa1fcd289e6a30daac77aca1a18f8a703fa093aa024e49c814016 5349 main/binary-arm64/Packages
+ 6b3c479fd7021f1b10e513e4adbcabb7b570095cad899ad24084b72cd7370162 2133 main/binary-arm64/Packages.gz
  3bef32e86ba38e0bbd26cdbac1ff0707867ab9dacb5b75c339294c54a356770d 153 main/binary-arm64/Release
- 2892aae753ccedfeb43d12022e99ce0ab70fb6c926cf357ee83e764c0ba5f39f 5335 main/binary-amd64/Packages
- 4d9d3e0a8c83af49f14e9561263421aa65a0905ce0c7de87d9c8504988d7edcf 2148 main/binary-amd64/Packages.gz
+ f111fcd2126b1f521bd5499a2c83a79b434cc3f7737c2c210199e97926b7e4b9 5335 main/binary-amd64/Packages
+ 1d1f7a63642b19fe5e07f233eec7815ca40ee148ea37b9be85568ee46a38e7aa 2133 main/binary-amd64/Packages.gz
  bac785b24d62d4f840e0c3e9a8d11eca4c42e3ba47febd6bbe87cd862e08957d 153 main/binary-amd64/Release

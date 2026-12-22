@@ -25,30 +25,30 @@ Description: Spin down idle hard disks
  hd-idle is 10 minutes.
 
 Package: lomo-backend
-Version: 2026-12-07.12-32-01.0.7bb2713
+Version: 2026-12-22.10-33-35.0.ba94b6b
 Maintainer: Lomoware
 Architecture: armhf
 Priority: 1
 Section: main
-Filename: pool/main/l/lomo-backend/lomo-backend_2026-12-07.12-32-01.0.7bb2713_armhf.deb
-Size: 10370784
-SHA256: 827bd11efae0d69f333d5f048ccc92c4021167f9cd5841939808ca24b179f3e9
-SHA1: 609bf1ac6e0cf90372d4267e020113b7d9d5c206
-MD5sum: d64f223f14572244ceb3d2c87c657d56
+Filename: pool/main/l/lomo-backend/lomo-backend_2026-12-22.10-33-35.0.ba94b6b_armhf.deb
+Size: 10370160
+SHA256: 9ec2d57714b2c87f2c6b65e84e5e47d298cc71331c5d2405a7e86ec2ad8cbfe9
+SHA1: f1b0929487cc67022d2253b3f7c5d1f94a06e7c1
+MD5sum: 024bcb4642d06bb539a440eb057ee007
 Description: lomo backend
 Depends: sqlite3, zip, libimage-exiftool-perl, ffmpeg, rsync, lomo-vips, libblkid1, util-linux, samba, samba-common-bin, smbclient, cifs-utils
 
 Package: lomo-backend-docker
-Version: 2026-12-02.09-36-09.0.aca8685
+Version: 2026-12-22.10-33-35.0.ba94b6b
 Maintainer: Lomoware
 Architecture: armhf
 Priority: 1
 Section: main
-Filename: pool/main/l/lomo-backend-docker/lomo-backend-docker_2026-12-02.09-36-09.0.aca8685_armhf.deb
-Size: 10190396
-SHA256: bf1ba6f62fc9cbe81419c802574686ef0270bb60eb34ad221ff0a7740846bc51
-SHA1: eb96540700358967bce17c6e3e9318884714e8bf
-MD5sum: 27d003b5b2c5aa319a28ab9ccd8010d9
+Filename: pool/main/l/lomo-backend-docker/lomo-backend-docker_2026-12-22.10-33-35.0.ba94b6b_armhf.deb
+Size: 10191192
+SHA256: 1a5824249d47f4b8c0575233e816576d6358d1bccd2e1ec41064d13764105c18
+SHA1: 2f7042bc108da9fedb893f3aa9ca23f8d4ecead0
+MD5sum: 50b3c462c4fcb5056b6b0cbb8efc64ee
 Description: lomo backend
 Depends: sqlite3, zip, libimage-exiftool-perl, ffmpeg, rsync, lomo-vips, libblkid1, util-linux, samba, samba-common-bin, smbclient, cifs-utils
 

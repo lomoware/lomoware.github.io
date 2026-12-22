@@ -1,28 +1,28 @@
 Package: lomo-backend
-Version: 2026-12-07.12-32-01.0.7bb2713
+Version: 2026-12-22.10-33-35.0.ba94b6b
 Maintainer: Lomoware
 Architecture: arm64
 Priority: 1
 Section: main
-Filename: pool/main/l/lomo-backend/lomo-backend_2026-12-07.12-32-01.0.7bb2713_arm64.deb
-Size: 10150896
-SHA256: b34d56f8d37f563d87d97b1a984c7c03a33b2fb6acf933ce32e17312600e9d0a
-SHA1: 1c39899e938754670af62ae695deec092808bc61
-MD5sum: c6367fe6da22b8872f6a67fa4d60a8ae
+Filename: pool/main/l/lomo-backend/lomo-backend_2026-12-22.10-33-35.0.ba94b6b_arm64.deb
+Size: 10152252
+SHA256: a56e98792b1dde757d2c6686ed3e3cf14f6abd3a70a9046e1948aa9bc5720fcb
+SHA1: 39600341d8e5f656ff6b12b25b42ff9e6ed82c00
+MD5sum: 2b848a793de7ba42ad66f72ace4a16c3
 Description: lomo backend
 Depends: sqlite3, zip, libimage-exiftool-perl, ffmpeg, rsync, lomo-vips, libblkid1, util-linux
 
 Package: lomo-backend-docker
-Version: 2026-12-02.09-36-09.0.aca8685
+Version: 2026-12-22.10-33-35.0.ba94b6b
 Maintainer: Lomoware
 Architecture: arm64
 Priority: 1
 Section: main
-Filename: pool/main/l/lomo-backend-docker/lomo-backend-docker_2026-12-02.09-36-09.0.aca8685_arm64.deb
-Size: 9967020
-SHA256: ff27e064b73aac469b56864ec432a2fa0bad1759c6089b6840b865829737a1ae
-SHA1: 95540bbde9e06da203c13a9c56df6bb350bf72e0
-MD5sum: e504f09293091aeffc74301faaaa7f30
+Filename: pool/main/l/lomo-backend-docker/lomo-backend-docker_2026-12-22.10-33-35.0.ba94b6b_arm64.deb
+Size: 9972916
+SHA256: 1c497241ae93c3e6e2f082d0b293376db80b45c5df6c62ede694a46a6a951b4c
+SHA1: ae316953f5a2b59607e2c90cf67d055bd8a21e05
+MD5sum: 35560283a76ce185c4367d68fafda8d4
 Description: lomo backend
 Depends: sqlite3, zip, libimage-exiftool-perl, ffmpeg, rsync, lomo-vips, libblkid1, util-linux, samba, samba-common-bin, smbclient, cifs-utils
 
